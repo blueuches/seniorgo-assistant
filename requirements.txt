@@ -1,0 +1,3 @@
+rasa==3.6.20    # or whatever version you're using
+rasa-sdk==3.6.2 # if you use custom actions
+sqlalchemy<2.0

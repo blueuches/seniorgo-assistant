@@ -1,0 +1,17 @@
+# Python / virtual env
+.venv/
+__pycache__/
+*.pyc
+
+# Rasa internal files
+.rasa/
+
+# Trained models (optional: ignore if you let Docker train)
+models/
+
+# OS / editor junk
+.env
+*.log
+.DS_Store
+.idea/
+.vscode/
